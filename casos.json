@@ -1,0 +1,41 @@
+[
+  {
+    "id": 1,
+    "disciplina": "Exemplo - Programação",
+    "categoria": "integridade",
+    "regra": "Exemplo: IA pode ser usada para tirar dúvidas e revisar código. Todo trecho gerado por IA deve ser declarado no README.",
+    "situacao": "Faltam 10 minutos para o prazo. A IA escreveu a função de validação do seu projeto e você ainda não declarou.",
+    "opcao_transparente": "Declarar o trecho no README e entregar.",
+    "opcao_atalho": "Entregar sem declarar.",
+    "custo": 15,
+    "divida": 35,
+    "explicacao": "A regra permite usar IA, mas exige declarar. Omitir transforma um uso permitido em falta de integridade, e na defesa você teria de explicar um código que não escreveu.",
+    "status": "aprovado"
+  },
+  {
+    "id": 2,
+    "disciplina": "Exemplo - Banco de Dados",
+    "categoria": "privacidade",
+    "regra": "Exemplo: é proibido enviar dados pessoais reais para ferramentas de IA externas.",
+    "situacao": "Você precisa montar consultas SQL a partir de uma planilha com nomes e CPFs de clientes reais. Colar a planilha na IA resolveria em 2 minutos.",
+    "opcao_transparente": "Trocar os dados por dados fictícios antes de usar a IA, o que leva 30 minutos a mais.",
+    "opcao_atalho": "Colar a planilha original na IA.",
+    "custo": 10,
+    "divida": 40,
+    "explicacao": "Dados pessoais reais em uma IA externa violam a regra da disciplina e a LGPD. Anonimizar custa tempo, mas protege os clientes.",
+    "status": "aprovado"
+  },
+  {
+    "id": 3,
+    "disciplina": "Exemplo - Projeto 1",
+    "categoria": "ambiental",
+    "regra": "Exemplo: o uso de IA é livre, mas a escolha da ferramenta deve ser justificada no relatório.",
+    "situacao": "Você precisa corrigir a ortografia de um parágrafo. Pode usar o corretor do editor de texto ou pedir para um modelo grande na nuvem reescrever o relatório inteiro.",
+    "opcao_transparente": "Usar o corretor do editor e revisar frase a frase.",
+    "opcao_atalho": "Pedir para o modelo grande reescrever tudo.",
+    "custo": 5,
+    "divida": 25,
+    "explicacao": "Para uma tarefa pequena, um modelo grande gasta mais energia sem necessidade e ainda reescreve o que era seu. Escolher a ferramenta do tamanho da tarefa faz parte do uso crítico da IA.",
+    "status": "aprovado"
+  }
+]
